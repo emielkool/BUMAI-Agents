@@ -79,6 +79,19 @@ tags:
 
 ---
 
+### Zondag 29 november
+
+→ Dagbriefing: [ai-briefing-2026-11-29.md](../ai-briefing-2026-11-29.md)
+
+**Highlights:**
+- **DeepSeek open-sourct eerste IMO-gold wiskundemodel** onder Apache 2.0 — open-weight bereikt olympisch wiskundeniveau; strategisch relevant voor EU-soevereiniteitsdebatten over AI-afhankelijkheid.
+- **EU AI Act-deadline 2 december: D-3** — machine-leesbare markering van AI-gegenereerde content en Article 5-verboden (o.a. CSAM via AI) gaan aanstaande woensdag in; LiteLLM-kwetsbaarheid (CVE-2026-40217) heeft dezelfde deadline voor federale patching.
+- **Autonoom AI-agent van Chinese APT ontdekt zelfstandig zero-day** — Amazon Threat Intelligence bevestigt een kwalitatief nieuw dreigingsniveau waarbij geen menselijke sturing meer nodig is voor zero-day discovery.
+
+**Ctac-relevantie van de dag:** De 2 december deadline is aanstaande woensdag — controleer vandaag nog of AI-gegenereerde content in klantprojecten machine-leesbaar gemarkeerd is; dit is de laatste volle werkweek om te handelen. Tegelijk biedt de Accenture-bevinding (slechts 7% CIO's heeft AI geoptimaliseerd, 64% schaalt) een directe propositie voor Ctac als implementatie- en ROI-partner.
+
+---
+
 ### Zaterdag 28 november
 
 → Dagbriefing: [ai-briefing-2026-11-28.md](../ai-briefing-2026-11-28.md)
