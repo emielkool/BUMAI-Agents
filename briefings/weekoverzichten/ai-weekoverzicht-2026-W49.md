@@ -28,7 +28,14 @@ tags:
 
 ### Dinsdag 1 december
 
-*(geen briefing beschikbaar voor deze dag)*
+→ Dagbriefing: [ai-briefing-2026-12-01.md](../ai-briefing-2026-12-01.md)
+
+**Highlights:**
+- **EU AI Act: twee nieuwe verboden vandaag van kracht** – Per 2 december zijn AI-systemen verplicht machine-leesbare markeringen op output te plaatsen en zijn AI-nudifiers en CSAM-generatie verboden. Eerste concrete handhavingsmoment van de Digital Omnibus.
+- **Anthropic en OpenAI pleiten voor overheidsbevoegdheid om AI tijdelijk stil te leggen** – Dario Amodei bevestigt vertraging van het volgende Claude-model; de CEO's positioneren zich tegelijk als veiligheidsverantwoordelijk en als strategische spelers richting regulering.
+- **Canadese overheid getroffen door AI-ondersteunde cyberaanval** – Ottawa meldt AI-gebruik door aanvallers op overheidssystemen; de Rhysida ransomware-groep zet AI-codeeragents in voor aanvallen. AI-security wordt van theorie naar actueel risico.
+
+**Ctac-relevantie van de dag:** De EU AI Act-deadline van vandaag, de verdubbeling van Nederlandse AI-adoptie naar 41% (CBS) en de groeiende AI-securitydreiging bieden Ctac drie directe gespreksopeners bij klanten: compliance-audit voor generatieve AI-tools, security governance rond AI-credentials en coding agents, en propositie-ontwikkeling richting het NL-MKB dat nu snel adopteert maar onervaren blijft.
 
 ---
 
