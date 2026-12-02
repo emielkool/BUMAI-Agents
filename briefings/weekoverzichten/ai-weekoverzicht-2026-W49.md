@@ -41,7 +41,14 @@ tags:
 
 ### Woensdag 2 december
 
-*(geen briefing beschikbaar voor deze dag)*
+→ Dagbriefing: [ai-briefing-2026-12-02.md](../ai-briefing-2026-12-02.md)
+
+**Highlights:**
+- **EU AI Act: twee nieuwe verboden vandaag van kracht** – Vanaf 2 december zijn non-consensuele seksuele AI-content en AI-gegenereerd CSAM verboden, met fines tot €35M of 7% wereldwijde omzet. Tegelijk vervalt de overgangsperiode voor transparantieplicht (Art. 50) voor generatieve AI.
+- **Amazon lanceert open-weights model Ergo** – 2.200 tokens/seconde op Trainium-chips; scoort boven Opus 5.5 op codeer- en agentische benchmarks. Interessant voor on-premise deployments bij gevoelige klanten.
+- **88% van enterprises rapporteerde AI-agentincidenten in het afgelopen jaar** – Gravitee-onderzoek toont groot beveiligingsgat: slechts 21% heeft real-time zicht op wat hun agents doen. FBI startte campagne van 90 dagen.
+
+**Ctac-relevantie van de dag:** De EU AI Act-transparantieplicht is nu actief, de AI-agentsecurity-crisis biedt een directe propositiekans (monitoring, MCP-beveiliging, governance), en CBS-data bevestigt dat 41% van NL-bedrijven AI gebruikt — de mkb-inhaalslag maakt een gestandaardiseerd Ctac-aanbod strategisch relevant.
 
 ---
 
