@@ -1,0 +1,77 @@
+---
+Stakeholders:
+  - Emiel Kool
+  - Eloy Schultz
+Week: 2026-W49
+Periode: 2026-11-30 / 2026-12-06
+Status: In uitvoering
+tags:
+  - weekoverzicht
+---
+
+# AI Weekoverzicht – Week 49 (30 november – 6 december 2026)
+
+---
+
+### Maandag 30 november
+
+→ Dagbriefing: [ai-briefing-2026-11-30.md](../ai-briefing-2026-11-30.md)
+
+**Highlights:**
+- **EU AI Act deadline 2 december**: morgen gaat het verbod op AI-gegenereerde CSAM en niet-consensuele seksuele beeldcontent in. Eerste concrete handhavingsdeadline na augustus 2026 — organisaties moeten hun AI-tools gecontroleerd hebben.
+- **Prompt injection CVEs in Copilot & Cursor (CVSS tot 9.8)**: ernstige kwetsbaarheden in Microsoft Copilot, GitHub Copilot en Cursor IDE zijn aangetoond. Raakt vrijwel elke development-omgeving direct en maakt AI security governance urgent.
+- **NL AI-gebruik verdubbeld naar 41%, maar innovatie blijft achter**: CBS meldt sterke adoptiegroei, maar UvA/SEO-monitor concludeert dat bedrijven AI primair inzetten voor bestaande processen — adoptie en echte transformatie zijn twee verschillende dingen.
+
+**Ctac-relevantie van de dag:** De combinatie van de morgen ingaande EU AI Act-deadline, ernstige security-kwetsbaarheden in veelgebruikte AI-codeertools en de Nederlandse positie als hekkensluiter in AI-verzekering biedt Ctac concrete gespreksstof bij klanten: compliance-checks, AI security governance en de kloof tussen adoptie en werkelijke transformatie zijn drie directe propositiemogelijkheden.
+
+---
+
+### Dinsdag 1 december
+
+→ Dagbriefing: [ai-briefing-2026-12-01.md](../ai-briefing-2026-12-01.md)
+
+**Highlights:**
+- **EU AI Act: twee nieuwe verboden vandaag van kracht** – Per 2 december zijn AI-systemen verplicht machine-leesbare markeringen op output te plaatsen en zijn AI-nudifiers en CSAM-generatie verboden. Eerste concrete handhavingsmoment van de Digital Omnibus.
+- **Anthropic en OpenAI pleiten voor overheidsbevoegdheid om AI tijdelijk stil te leggen** – Dario Amodei bevestigt vertraging van het volgende Claude-model; de CEO's positioneren zich tegelijk als veiligheidsverantwoordelijk en als strategische spelers richting regulering.
+- **Canadese overheid getroffen door AI-ondersteunde cyberaanval** – Ottawa meldt AI-gebruik door aanvallers op overheidssystemen; de Rhysida ransomware-groep zet AI-codeeragents in voor aanvallen. AI-security wordt van theorie naar actueel risico.
+
+**Ctac-relevantie van de dag:** De EU AI Act-deadline van vandaag, de verdubbeling van Nederlandse AI-adoptie naar 41% (CBS) en de groeiende AI-securitydreiging bieden Ctac drie directe gespreksopeners bij klanten: compliance-audit voor generatieve AI-tools, security governance rond AI-credentials en coding agents, en propositie-ontwikkeling richting het NL-MKB dat nu snel adopteert maar onervaren blijft.
+
+---
+
+### Woensdag 2 december
+
+→ Dagbriefing: [ai-briefing-2026-12-02.md](../ai-briefing-2026-12-02.md)
+
+**Highlights:**
+- **EU AI Act: twee nieuwe verboden vandaag van kracht** – Vanaf 2 december zijn non-consensuele seksuele AI-content en AI-gegenereerd CSAM verboden, met fines tot €35M of 7% wereldwijde omzet. Tegelijk vervalt de overgangsperiode voor transparantieplicht (Art. 50) voor generatieve AI.
+- **Amazon lanceert open-weights model Ergo** – 2.200 tokens/seconde op Trainium-chips; scoort boven Opus 5.5 op codeer- en agentische benchmarks. Interessant voor on-premise deployments bij gevoelige klanten.
+- **88% van enterprises rapporteerde AI-agentincidenten in het afgelopen jaar** – Gravitee-onderzoek toont groot beveiligingsgat: slechts 21% heeft real-time zicht op wat hun agents doen. FBI startte campagne van 90 dagen.
+
+**Ctac-relevantie van de dag:** De EU AI Act-transparantieplicht is nu actief, de AI-agentsecurity-crisis biedt een directe propositiekans (monitoring, MCP-beveiliging, governance), en CBS-data bevestigt dat 41% van NL-bedrijven AI gebruikt — de mkb-inhaalslag maakt een gestandaardiseerd Ctac-aanbod strategisch relevant.
+
+---
+
+### Donderdag 3 december
+
+*(geen briefing beschikbaar voor deze dag)*
+
+---
+
+### Vrijdag 4 december
+
+*(geen briefing beschikbaar voor deze dag)*
+
+---
+
+## 🔄 Weeksynthese
+
+*(Wordt aangevuld aan het einde van de week.)*
+
+## 💡 Strategische aandachtspunten voor Ctac
+
+*(Wordt aangevuld aan het einde van de week.)*
+
+## 📚 Meest gelezen bronnen deze week
+
+*(Wordt aangevuld aan het einde van de week.)*
