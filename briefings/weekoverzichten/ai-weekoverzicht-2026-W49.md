@@ -54,7 +54,14 @@ tags:
 
 ### Donderdag 3 december
 
-*(geen briefing beschikbaar voor deze dag)*
+→ Dagbriefing: [ai-briefing-2026-12-03.md](../ai-briefing-2026-12-03.md)
+
+**Highlights:**
+- **Amazon Ergo live**: Amazon lanceert zijn eerste eigen open-weight model (1,1 biljoen parameters) voor langlopende agentische taken — direct de grootste open-weight release tot nu toe en een directe aanval op de enterprise agent-markt.
+- **AWS Claude on-premises**: Enterprise klanten kunnen Claude nu draaien in hun eigen datacenter, een doorbraak voor sectoren met strenge data-residency-eisen (zorg, overheid, finance).
+- **Canada offline na AI-aanvallen**: De Canadese overheid overweegt overheidsdiensten tijdelijk offline te halen na AI-ondersteunde cyberaanvallen; aanvallers gebruiken AI-tools om kwetsbaarheden sneller te vinden en te exploiteren.
+
+**Ctac-relevantie van de dag:** De introductie van Claude on-premises via AWS is een directe propositiekans voor Ctac's publieke-sector- en zorgklanten die eerder aarzelenden vanwege data-residency. Tegelijk maakt de Canadese hack duidelijk dat AI security governance nu een must-have is in elk AI-implementatietraject — niet een nice-to-have.
 
 ---
 
