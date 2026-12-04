@@ -67,7 +67,14 @@ tags:
 
 ### Vrijdag 4 december
 
-*(geen briefing beschikbaar voor deze dag)*
+→ Dagbriefing: [ai-briefing-2026-12-04.md](../ai-briefing-2026-12-04.md)
+
+**Highlights:**
+- **Post-quantum cryptografie-alarm**: Anthropic's AI-modellen ontdekten theoretische aanvallen op geavanceerde versleuteling; acht techgiganten (waaronder OpenAI, Google, Microsoft, Apple) deden een gezamenlijke oproep tot post-quantum cryptografie. Cloudflare stelt de directe praktische dreiging als beperkt, maar de toonzetting is uitzonderlijk.
+- **AI-zelfverbetering als drempelmoment**: OpenAI meldt dat zijn nieuwste model de interne "High"-drempel voor AI self-improvement heeft bereikt; Anthropic vertraagde zijn volgend frontier-model 6 weken wegens safety en alignment — een zeldzame openbare erkenning van een kritieke capability-grens.
+- **Big Tech roept collectief om AI-regulering**: Dario Amodei, Sam Altman en Demis Hassabis pleitten op dezelfde dag voor strenge limieten, waaronder verplichte risicobeoordelingen en een 60–90 daagse pauze bij nieuwe modellen — een opmerkelijk eensgezind signaal van de drie grootste westerse AI-labs.
+
+**Ctac-relevantie van de dag:** De post-quantum oproep van acht techgiganten biedt een directe haak voor Ctac om klanten in gereguleerde sectoren te adviseren over kwantumbestendige cryptografie-roadmaps. Tegelijk biedt de Google Workspace MCP-enforcement-deadline (1 februari 2027) en nieuw Copilot-exfiltratie-onderzoek concrete compliance- en security-propositiekansen.
 
 ---
 
