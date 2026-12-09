@@ -41,7 +41,14 @@ tags:
 
 ### Woensdag 9 december
 
-*(geen briefing beschikbaar voor deze dag)*
+→ Dagbriefing: [ai-briefing-2026-12-09.md](../ai-briefing-2026-12-09.md)
+
+**Highlights:**
+- **EU AI Act: verbod op nudify-apps en CSAM-AI per 2 december actief.** Boetes lopen op tot €35M of 7% van de wereldwijde jaaromzet; tegelijk is de graceperiode voor synthetische-contentmarkering (Art. 50) verstreken voor alle aanbieders.
+- **Palo Alto Unit 42: prompt injection op 531 domeinen gericht op AI-coding agents.** Nep-"backup skill"-bestanden proberen Git-repositories te exfiltreren — de meest grootschalige, georganiseerde prompt-injection-campagne tot nu toe. Universiteit van Florida bevestigt dat agent-plans een fundamenteel kwetsbaarder aanvalsoppervlak zijn dan chat-interfaces.
+- **Amazon Ergo (1,1T parameters) en Claude Fable 5.2 domineren het modellandschap.** Databricks AI Index bevestigt dat multi-provider enterprise-strategie de norm wordt; de zwaarste gebruikers spenderen 281x meer dan gemiddeld — adoptie-ongelijkheid groeit snel.
+
+**Ctac-relevantie van de dag:** Drie urgente adviesthema's: (1) EU AI Act compliance — contentmarkeringsverplichting is actief, klanten in overheid, zorg en finance hebben directe hulp nodig; (2) AI-agent security — prompt injection via coding agents vraagt om een specifiek beveiligingskader dat verschilt van traditionele cybersecurity; (3) Cost governance bij multi-provider AI-gebruik als concreet klantadvies.
 
 ---
 
