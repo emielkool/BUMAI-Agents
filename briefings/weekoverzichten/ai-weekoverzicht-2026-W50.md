@@ -54,7 +54,14 @@ tags:
 
 ### Donderdag 10 december
 
-*(geen briefing beschikbaar voor deze dag)*
+→ Dagbriefing: [ai-briefing-2026-12-10.md](../ai-briefing-2026-12-10.md)
+
+**Highlights:**
+- **Google Gemini Agent for Workspace lanceert met multi-vendor support:** Bedrijven kunnen nu Claude (Anthropic) en binnenkort OpenAI-modellen inzetten binnen Google Workspace. Agents krijgen eigen e-mailadressen en agenda's – een fundamentele stap richting AI als digitale collega.
+- **EU AI Act 2 december deadline bevestigd:** Synthetische contentmarkering (Art. 50) is nu verplicht en nudification-ban is van kracht; high-risk AI-regels (Annex III) zijn uitgesteld naar december 2027. Technische standaarden voor marking zijn echter nog niet gereed.
+- **Cryptografie onder druk door AI-modellen:** OpenAI en Anthropic rapporteren wiskundige zwakheden in gangbare internetcryptografie, gevonden bij het testen van frontier-modellen. NSA en CISA roepen op tot versnelde post-quantum migratie.
+
+**Ctac-relevantie van de dag:** Google's multi-vendor Workspace Agent is een directe implementatiekans voor Ctac bij bestaande Google-klanten, zonder vendor lock-in. Tegelijk maakt de combinatie van AI coding agent secrets-lekken en AI-gedreven cryptografie-aanvallen een "AI Agent Security Baseline"-dienst actueel als nieuwe propositie voor gereguleerde sectoren.
 
 ---
 
