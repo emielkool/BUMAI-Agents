@@ -10,49 +10,107 @@ tags:
   - weekoverzicht
 ---
 
-# AI Weekoverzicht – Week 50, 2026
+# AI Weekoverzicht – Week 50 (7–11 december 2026)
 
-> Synthese van AI-ontwikkelingen van 7 t/m 11 december 2026. Geen dagbriefings beschikbaar voor deze week — weekoverzicht opgesteld op basis van directe web-research.
+---
+
+### Maandag 7 december
+
+→ Dagbriefing: [ai-briefing-2026-12-07.md](../ai-briefing-2026-12-07.md)
+
+**Highlights:**
+- **EU AI Act milestone:** Per 2 december zijn nieuwe verboden op NCII/CSAM van kracht en is Art. 50-markering van AI-gegenereerde content verplicht voor alle aanbieders die vóór augustus 2026 al actief waren. Hoog-risico-verplichtingen (Annex III) zijn via de Digital Omnibus verschoven naar december 2027.
+- **OpenAI: wiskundig "doorbraak" + self-improvement alarm:** OpenAI claimt dat zijn nieuwste redeneermodel een eeuwenoud topologieprobleem heeft opgelost, én dat het intern voldoet aan het "High"-niveau voor AI-zelfverbetering — wat bij Anthropic een veiligheidsprotocol triggerde en een vertraging van zes weken voor hun volgende model.
+- **AI en encryptiedreiging:** UK NCSC en NSA waarschuwen openlijk voor een langetermijnbedreiging voor huidige encryptiestandaarden door AI; Anthropic en OpenAI publiceren gezamenlijk statement en roepen sector op tot versnelde encryptie-upgrades.
+
+**Ctac-relevantie van de dag:** De EU AI Act-verplichting voor AI-contentmarkering is nu actief en raakt vrijwel elke Ctac-klant met een generatieve AI-implementatie — dit is een directe aanleiding voor een compliancescan. Tegelijk maken MCP-server supply chain-aanvallen en AI coding agent-kwetsbaarheden een kort beveiligingskader rondom AI-toolchain gebruik urgent als nieuw adviesthema.
+
+---
+
+### Dinsdag 8 december
+
+→ Dagbriefing: [ai-briefing-2026-12-08.md](../ai-briefing-2026-12-08.md)
+
+**Highlights:**
+- **Microsoft integreert Claude in M365 Copilot (9 dec):** Vanaf morgen wordt Anthropic Claude de standaard-LLM voor Microsoft 365 Copilot-tenants die zelf geen model hebben ingesteld. Organisaties moeten vandaag nog actie ondernemen als ze een andere voorkeur hebben.
+- **Quantum-aanval op lattice-cryptografie:** Anthropic publiceerde onderzoek naar kwetsbaarheden in post-quantum standaarden; acht techbedrijven (o.a. Google, Microsoft, AWS, Apple) reageren met een gezamenlijk statement en versnelde encryptie-migratie vóór H1 2027.
+- **EU AI Act contentmarking nu verplicht + 800% AI-infrastructure attacks:** De markerings­plicht voor synthetische content geldt nu voor alle aanbieders; tegelijkertijd meldt AWS een stijging van 800% in exploit-pogingen op AI-infrastructuur in 2026.
+
+**Ctac-relevantie van de dag:** De M365 Copilot-standaardwijziging morgen is een directe aanleiding voor klantgesprekken over AI-modelbeleid. Combineer dit met de EU AI Act contentmarking-verplichting (nu actief) voor een gecombineerde compliance- en governance-review.
+
+---
+
+### Woensdag 9 december
+
+→ Dagbriefing: [ai-briefing-2026-12-09.md](../ai-briefing-2026-12-09.md)
+
+**Highlights:**
+- **EU AI Act: verbod op nudify-apps en CSAM-AI per 2 december actief.** Boetes lopen op tot €35M of 7% van de wereldwijde jaaromzet; tegelijk is de graceperiode voor synthetische-contentmarkering (Art. 50) verstreken voor alle aanbieders.
+- **Palo Alto Unit 42: prompt injection op 531 domeinen gericht op AI-coding agents.** Nep-"backup skill"-bestanden proberen Git-repositories te exfiltreren — de meest grootschalige, georganiseerde prompt-injection-campagne tot nu toe. Universiteit van Florida bevestigt dat agent-plans een fundamenteel kwetsbaarder aanvalsoppervlak zijn dan chat-interfaces.
+- **Amazon Ergo (1,1T parameters) en Claude Fable 5.2 domineren het modellandschap.** Databricks AI Index bevestigt dat multi-provider enterprise-strategie de norm wordt; de zwaarste gebruikers spenderen 281x meer dan gemiddeld — adoptie-ongelijkheid groeit snel.
+
+**Ctac-relevantie van de dag:** Drie urgente adviesthema's: (1) EU AI Act compliance — contentmarkeringsverplichting is actief, klanten in overheid, zorg en finance hebben directe hulp nodig; (2) AI-agent security — prompt injection via coding agents vraagt om een specifiek beveiligingskader dat verschilt van traditionele cybersecurity; (3) Cost governance bij multi-provider AI-gebruik als concreet klantadvies.
+
+---
+
+### Donderdag 10 december
+
+→ Dagbriefing: [ai-briefing-2026-12-10.md](../ai-briefing-2026-12-10.md)
+
+**Highlights:**
+- **Google Gemini Agent for Workspace lanceert met multi-vendor support:** Bedrijven kunnen nu Claude (Anthropic) en binnenkort OpenAI-modellen inzetten binnen Google Workspace. Agents krijgen eigen e-mailadressen en agenda's – een fundamentele stap richting AI als digitale collega.
+- **EU AI Act 2 december deadline bevestigd:** Synthetische contentmarkering (Art. 50) is nu verplicht en nudification-ban is van kracht; high-risk AI-regels (Annex III) zijn uitgesteld naar december 2027. Technische standaarden voor marking zijn echter nog niet gereed.
+- **Cryptografie onder druk door AI-modellen:** OpenAI en Anthropic rapporteren wiskundige zwakheden in gangbare internetcryptografie, gevonden bij het testen van frontier-modellen. NSA en CISA roepen op tot versnelde post-quantum migratie.
+
+**Ctac-relevantie van de dag:** Google's multi-vendor Workspace Agent is een directe implementatiekans voor Ctac bij bestaande Google-klanten, zonder vendor lock-in. Tegelijk maakt de combinatie van AI coding agent secrets-lekken en AI-gedreven cryptografie-aanvallen een "AI Agent Security Baseline"-dienst actueel als nieuwe propositie voor gereguleerde sectoren.
+
+---
+
+### Vrijdag 11 december
+
+*(geen dagbriefing beschikbaar voor deze dag)*
+
+---
 
 ## 🏆 Weekhighlights
 
-1. **Google Gemini Agent for Workspace gaat wereldwijd met multi-model support.** Google lanceerde zijn Gemini Agent voor bedrijfsklanten globaal en integreert nu zowel Anthropic Claude (Opus 5.5 en Sonnet 5.5) als OpenAI-modellen in één omgeving. Dit markeert een kantelpunt: het ecosysteem wint het van de exclusieve modelkeuze. Enterprise AI wordt platform, niet product.
+1. **EU AI Act handhaving gestart — compliance-kloof is nu reëel.** De Art. 50-marking grace period is gesloten, twee nieuwe Art. 5-verboden zijn actief (NCII/CSAM), en de Digital Omnibus (Reg. 2026/1744) heeft high-risk Annex III-termijnen verschoven naar december 2027. Probleem: de delegated acts voor uitvoering zijn er nog niet — wat rechtsonzekerheid creëert juist nu de wet afdwingbaar is.
 
-2. **Anthropic domineert enterprise API-markt na IPO.** Na de Anthropic-beursgang is het marktaandeel in enterprise LLM API-spend gestegen naar 55%, ruim voor OpenAI (31%) en Google (9%). Tegelijkertijd is OpenAI's aandeel in enterprise AI-trainingsplatformen gekelderd van 88% naar 25% in één jaar — Microsoft Copilot heeft die positie overgenomen.
+2. **Google Gemini Agent for Workspace gaat globaal met multi-model support.** Claude (Anthropic) en OpenAI-modellen zijn nu direct beschikbaar in Google Workspace. Agents krijgen eigen e-mailadressen en agenda's. Kantelpunt: enterprise AI is geen model meer, maar een platform. Vendor lock-in op LLM-niveau verdwijnt snel.
 
-3. **EU AI Act December 2 deadline gesloten — handhaving begint.** De grace period voor machine-leesbare markering van AI-gegenereerde content is verstreken. Twee nieuwe verboden onder Art. 5 zijn van kracht (niet-consensuele intieme beelden en CSAM). De Digital Omnibus (Reg. 2026/1744) verschuift de high-risk Annex III deadline naar december 2027, maar delegated acts ontbreken nog — wat een reële implementatiekloof creëert.
+3. **AI-agent security crisis: MCP-supply chain en prompt injection op industriële schaal.** Palo Alto Unit 42 trof prompt-injection-campagnes aan op 531 domeinen gericht op coding agents. BlueRock Security vond 36,7% van 7.000+ MCP-servers kwetsbaar. Capgemini rapporteerde dat 85% van bedrijven overweldigd is door AI-gedreven vulnerability management. De agent-stack groeit structureel sneller dan de bijbehorende beveiligingspraktijk.
 
-4. **MCP-infrastructuur blijkt massief kwetsbaar.** BlueRock Security analyseerde meer dan 7.000 MCP-servers en vond dat 36,7% kwetsbaar is voor server-side request forgery. Op ClawHub, de OpenClaw marketplace, werden 1.184 kwaadaardige skills gevonden. Een actief misbruikte CVE (CVE-2026-140133) voor code-execution via MCP is bekendgemaakt. De agent-stack groeit sneller dan de bijbehorende beveiligingspraktijken.
+4. **Anthropic domineert enterprise LLM-markt, Copilot wint trainingsmarkt.** Anthropic's aandeel in enterprise LLM API-spend is na de IPO gestegen naar 55% (OpenAI: 31%, Google: 9%). Tegelijkertijd viel OpenAI's aandeel in enterprise AI-trainingsplatformen van 88% naar 25% — Microsoft Copilot (50M+ agents, 50K-seat deployments 8x YoY) neemt die plek in. Twee parallelle concurrentieslagen.
 
-5. **Benelux is structureel niet klaar voor AI-agents — kans voor consultancy.** De Agentic Readiness Index 2026 (In The Pocket) testte 245 grote Nederlandse en Belgische organisaties: slechts 2 van de 245 laten een agent daadwerkelijk een volledige taak zelfstandig uitvoeren. Het gat tussen aankondigingen en implementatierijpheid is in de Benelux groter dan elders in Europa.
+5. **Benelux structureel niet klaar voor agents — maar klaar om geholpen te worden.** De Agentic Readiness Index 2026 (In The Pocket, 245 grote NL/BE-organisaties) toont dat slechts 2 van de 245 getest bedrijven een agent volledig zelfstandig laten werken. Investor- en leveranciersactiviteit (Nexus €3,7M, Insight Agent Store) staat in schril contrast met de lage operationele readiness bij afnemers.
 
 ## 🔍 Domeinpatronen
 
 ### 🧠 Technologie & Modellen
 
-De rode draad deze week: **autonomie en multi-model convergentie**. Google, Anthropic en OpenAI raken elkaar's territorium in. Google integreert Claude en OpenAI-modellen in Workspace. Anthropic lanceert *Claude Duet* — een proactieve agent die zelfstandig opereert zonder gebruikersprompt. Amazon bracht Ergo uit als open-weight agentic reasoning model voor enterprise-workflows; Alibaba's Qwen4-35B-A3B verscheen onder Apache 2.0 op Hugging Face. Het model-landschap democratiseert (meer open weights) terwijl de grote spelers tegelijkertijd de platformlaag vergrendelen. Kleine modellen voor agent-subtaken (Meta's Muse Ember 1.1 is 30% goedkoper voor subagent-taken) laten zien dat de economie van agent-systemen verder optimaliseert.
+De rode draad van week 50: **autonomie en multi-model convergentie**. Google integreert Claude en OpenAI-modellen in Workspace. Anthropic lanceerde *Claude Duet* — een proactieve agent die zelfstandig opereert zonder gebruikersprompt. Amazon bracht Ergo uit als open-weight agentic reasoning model (1,1T parameters); Alibaba's Qwen4-35B-A3B verscheen onder Apache 2.0. Het model-landschap democratiseert (meer open weights) terwijl de grote spelers tegelijkertijd de platformlaag vergrendelen. Kleine modellen voor agent-subtaken (Meta's Muse Ember 1.1 is 30% goedkoper voor subagent-taken) laten zien dat de economie van agent-systemen verder optimaliseert. Claude Fable 5.2 domineert benchmarks samen met Amazon Ergo.
 
 ### 🏛️ Governance & Beleid
 
-De EU AI Act treedt de handhavingsfase in, maar niet zonder fricties. De twee nieuwe Art. 5-verboden zijn van kracht, de markering-grace period is gesloten — maar de delegated acts voor uitvoering ontbreken nog. Dit creëert rechtsonzekerheid. De Digital Omnibus (Reg. 2026/1744) heeft hoge-risico-termijnen bewust opgeschoven naar 2027/2028, wat bedrijven ademruimte geeft maar ook de urgentie verlaagt. Het AI Office bewaakt GPAI-modelaanbieders actief. Concernerend: de UK AISI rapporteerde dat de monitorability van frontier-modellen structureel afneemt — een directe spanning met Art. 14 van de AI Act (vereiste menselijke oversight).
+De EU AI Act treedt de handhavingsfase in, maar niet zonder fricties. De Art. 50 marking-verplichting is actief, twee nieuwe Art. 5-verboden zijn van kracht — maar delegated acts voor uitvoering ontbreken. Dit is een typisch voorbeeld van wet die sneller loopt dan de technische uitvoering. De Digital Omnibus heeft Annex III-termijnen bewust opgeschoven naar 2027/2028 (ademruimte), maar dit verlaagt ook de urgentie bij afnemers terwijl de risico's reëel zijn. Zorgwekkend: UK AISI rapporteerde dat de monitorability van frontier-modellen structureel afneemt — een directe spanning met Art. 14 (vereiste menselijke oversight). Post-quantum cryptografie staat ook prominent op de agenda: NSA en CISA roepen op tot versnelde migratie.
 
 ### 🔐 Security & Risk
 
-Dit was een alarmeringsweek voor AI-security. Capgemini (10 december) rapporteerde dat 85% van de organisaties zegt overweldigd te worden door het tempo waarmee AI-systemen nieuwe kwetsbaarheden blootleggen — sneller dan ze kunnen patchen. Zscaler vond kritische fouten in elk enterprise AI-systeem dat ze analyseerden (mediaan: 16 minuten tot eerste kritieke faling). De MCP-ecosysteem-problemen zijn structureel: supply chain risico via kwaadaardige agent-plugins is nu bewezen, niet theoretisch. Opmerkelijk: Anthropic en OpenAI onthulden gezamenlijk dat hun onderzoekers onafhankelijk van elkaar zwakheden vonden in cryptografie-protocollen die het internet beveiligen — gepubliceerd op 5 december.
+Dit was de alarmeringsweek voor AI-security. Palo Alto Unit 42 vond georganiseerde prompt-injection-campagnes op industriële schaal. BlueRock Security's MCP-analyse toonde 36,7% kwetsbaarheid onder 7.000+ servers. Zscaler vond kritische fouten in elk enterprise AI-systeem dat ze analyseerden (mediaan: 16 minuten tot eerste kritieke faling). AWS meldt 800% stijging in exploit-pogingen op AI-infrastructuur. CVE-2026-140133 (MCP code-execution) is actief misbruikt. Opmerkelijk: Anthropic en OpenAI onthulden gezamenlijk cryptografie-zwakheden in internet-protocollen — gevonden bij het testen van frontier-modellen. De security-agenda is niet meer hypothetisch.
 
 ### 📈 Markt & Adoptie
 
-De enterprise AI-markt groeide in 2026 naar ~$177 miljard. Anthropic's positie is sterk, maar Microsoft Copilot domineert de brede enterprise-footprint: 50+ miljoen geregistreerde AI-agents op het Agent 365-platform, en 50.000-seat Copilot-deployments zijn 8x gestegen jaar-over-jaar. Google's relatieve marktdaling in enterprise API-spend (van 21% naar 9%) wordt gedeeltelijk gemaskeerd doordat zijn AI gebundeld zit in Workspace en Cloud. Lokaal (Benelux) is de markt actief: Brusselse startup Nexus haalde €3,7 miljoen op voor enterprise agent-deployments; Insight lanceerde een agent store voor de Benelux. Maar de Agentic Readiness Index legt bloot dat de vraagzijde structureel achterloopt.
+Enterprise AI spend groeide naar ~$177 miljard in 2026. Anthropic (na IPO) en OpenAI domineren de API-markt; Microsoft Copilot wint de brede enterprise-footprint. Google's positie in standalone API-spend daalt maar is onderschat door Workspace-bundeling. Lokaal (Benelux) is de markt actief aan de aanbodzijde: Nexus (€3,7M), Insight Agent Store — maar de vraagzijde is nog niet rijp voor autonome agents. OpenAI's Jony Ive device (device-first AI) is verschoven naar 2027 — de platform-slag vindt nu statt in enterprise software, niet hardware.
 
 ## 💼 Ctac-weekperspectief
 
-- **Positioneer als model-agnostische implementatiepartner.** De Google Gemini Agent global launch met Claude + OpenAI-integratie maakt duidelijk dat klanten steeds minder kiezen voor één model. Ctac's kans is niet het adviseren over welk model, maar het bouwen van de agent-architectuur en governance-laag die model-switching mogelijk maakt — binnen SAP, Microsoft en custom stacks.
+- **Positioneer als model-agnostische implementatiepartner.** De Google Gemini Agent global launch met Claude + OpenAI-integratie maakt duidelijk dat klanten steeds minder kiezen voor één model. Ctac's kans is niet het adviseren over welk model, maar het bouwen van de agent-architectuur en governance-laag die model-switching mogelijk maakt — binnen SAP, Microsoft en custom stacks. Dit is strategisch onderscheidend van resellers.
 
-- **Benelux readiness gap = concrete dienstverlening.** Slechts 2 van 245 Benelux-organisaties is daadwerkelijk klaar voor autonome agents (Agentic Readiness Index). Dit is een validatie van een *Agentic Readiness Assessment* als instappropositie — Ctac kan dit als gestructureerd aanbod neerzetten richting bestaande klanten in overheid, finance en industrie.
+- **Benelux readiness gap = concrete dienstverlening nu.** Slechts 2 van 245 Benelux-organisaties is daadwerkelijk klaar voor autonome agents (Agentic Readiness Index). Dit is een validatie van een *Agentic Readiness Assessment* als instappropositie — Ctac kan dit als gestructureerd aanbod neerzetten richting bestaande klanten in overheid, finance en industrie. Timing: Q1 2027 is het juiste moment, net voor Annex III-deadlines worden concreter.
 
-- **EU AI Act compliance is nu urgent, niet theoretisch.** De markering-deadline is gesloten, twee nieuwe verboden zijn actief. Klanten in sectoren met hoog AI-gebruik (overheid, zorg, finance) vragen begeleiding bij het interpreteren van de compliance-kloof tussen de wet en ontbrekende delegated acts. Ctac kan hier een praktische compliance-scan aanbieden.
+- **EU AI Act compliance is nu urgent, niet theoretisch.** De markering-deadline is gesloten, twee nieuwe verboden zijn actief. Klanten in sectoren met hoog AI-gebruik (overheid, zorg, finance) vragen begeleiding bij het interpreteren van de compliance-kloof tussen de wet en ontbrekende delegated acts. Ctac kan een praktische compliance-scan aanbieden die concreet advies geeft over wat nu actie vereist versus wat kan wachten.
 
-- **MCP-kwetsbaarheden openen AI security-propositie.** De bewezen supply chain-risico's via kwaadaardige agent-plugins (MCP/OpenClaw) zijn een concrete aanleiding voor een *AI Security Review* als nieuwe dienst. Dit sluit aan bij de brede enterprise-zorg (85% overweldigd door AI-driven vulnerability management) en versterkt Ctac's positie als verantwoorde AI-implementatiepartner.
+- **MCP-kwetsbaarheden + prompt injection = nieuwe security-propositie.** De bewezen supply chain-risico's via kwaadaardige agent-plugins (MCP/OpenClaw) en georganiseerde prompt-injection-campagnes zijn een concrete aanleiding voor een *AI Agent Security Baseline* als nieuwe dienst. Dit sluit aan bij de brede enterprise-zorg (85% overweldigd door AI-driven vulnerability management) en versterkt Ctac's positie als verantwoorde AI-implementatiepartner, zeker in gereguleerde sectoren.
 
 ## 📚 Bronnenlijst
 
