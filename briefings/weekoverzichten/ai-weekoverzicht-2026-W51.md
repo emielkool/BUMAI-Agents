@@ -28,7 +28,14 @@ tags:
 
 ### Dinsdag 15 december
 
-*(geen briefing beschikbaar voor deze dag)*
+→ Dagbriefing: [ai-briefing-2026-12-15.md](../ai-briefing-2026-12-15.md)
+
+**Highlights:**
+- **DeepSeek V4.1 Flash 1214** uitgebracht op 14 december; DeepSeek onthult ook zelf-verbeterende AI via RL, getraind op Huawei én Nvidia hardware – het Chinese lab blijft indrukwekkende technische voortgang boeken buiten het Westerse ecosysteem.
+- **OpenAI verliest enterprise-momentum drastisch**: aandeel in AI-trainingsmarkt kelderde van 88% (2025) naar 36% (2026), terwijl Microsoft Copilot koploper wordt – een markante verschuiving in de enterprise AI-landscape (DataCamp rapport).
+- **MCP supply chain aanval bevestigd**: zotero-mcp-server 0.18.1 gecompromitteerd via gestolen maintainer-credentials (10 december) – het meest concrete voorbeeld tot nu toe van supply chain risico in het MCP-ecosysteem.
+
+**Ctac-relevantie van de dag:** De EU AI Act markeringsdeadline van 2 december is verstreken; klanten die AI-output publiceren zonder markering lopen nu handhavingsrisico — een concrete adviesbehoefte voor Ctac als compliance-partner. Tegelijk maakt de MCP supply chain aanval duidelijk dat agent-implementaties een nieuw beveiligingsdomein vereisen, waarop Ctac proactief beleid kan ontwikkelen.
 
 ---
 
