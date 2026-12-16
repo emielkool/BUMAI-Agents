@@ -41,7 +41,14 @@ tags:
 
 ### Woensdag 16 december
 
-*(geen briefing beschikbaar voor deze dag)*
+→ Dagbriefing: [ai-briefing-2026-12-16.md](../ai-briefing-2026-12-16.md)
+
+**Highlights:**
+- **GPT-6.3 Astra nu breed beschikbaar** via AWS Bedrock én Google Vertex AI, met persistent reasoning tot 24 uur per taak — een serieuze stap richting productie-klare autonome AI-agentworkflows.
+- **Google Gemini Agent for Workspace integreert Claude én OpenAI** als switchable backend (9 december); Google positioneert zich als neutraal AI-platform voor enterprise, terwijl Gartner Google koploper noemt in agentic AI en cybersecurity.
+- **Dutch AI Regulatory Sandbox open voor aanvragen** (geopend 10 december); tegelijk waarschuwt de AP voor AI-ongelijkheid en heeft slechts 4 van de 10 organisaties formeel AI-beleid.
+
+**Ctac-relevantie van de dag:** De Dutch AI Regulatory Sandbox is een directe kans voor Ctac om klanten in overheid, zorg en finance te begeleiden bij juridisch-technische vragen aan toezichthouders. Tegelijk maakt de GitHub Copilot RCE-kwetsbaarheid (CVSS 9.6 via prompt injection in PR-beschrijvingen) duidelijk dat AI-coding tools een urgent security-reviewpunt zijn voor ontwikkelteams bij Ctac en haar klanten.
 
 ---
 
