@@ -54,7 +54,14 @@ tags:
 
 ### Donderdag 17 december
 
-*(geen briefing beschikbaar voor deze dag)*
+→ Dagbriefing: [ai-briefing-2026-12-17.md](../ai-briefing-2026-12-17.md)
+
+**Highlights:**
+- **GPT-6.3 Astra** is nu OpenAI's standaard flagship met native audio- en videocomprehensie, beschikbaar in ChatGPT en via de API — de lat voor multimodale enterprise-toepassingen ligt opnieuw hoger.
+- **Google Titanium** (16 dec): het eerste dedicated cybersecurity-frontier-model vond in 48 uur meer dan 100 kritieke kwetsbaarheden — beperkt beschikbaar, maar een signaal dat gespecialiseerde AI-modellen per domein de norm worden.
+- **Vier Amerikaanse staten** dagvaardden negen AI-bedrijven (OpenAI, Anthropic, Google, Meta) wegens 'catastrophische' veiligheidsrisico's; tegelijk zijn EU AI Act Art. 50-deadlines per 2 december definitief verstreken en kan handhaving starten.
+
+**Ctac-relevantie van de dag:** Twee urgente actiepunten: (1) klanten met generatieve AI in productie lopen nu handhavingsrisico op de Art. 50-transparantieverplichting — een directe opdracht voor Ctac als compliance-partner; (2) de 'Comment and Control'-aanval op Claude Code en Gemini CLI maakt duidelijk dat AI-coding tools in Ctac-omgevingen een security-review nodig hebben.
 
 ---
 
