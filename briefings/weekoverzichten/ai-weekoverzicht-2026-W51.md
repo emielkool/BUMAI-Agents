@@ -67,7 +67,14 @@ tags:
 
 ### Vrijdag 18 december
 
-*(geen briefing beschikbaar voor deze dag)*
+→ Dagbriefing: [ai-briefing-2026-12-18.md](../ai-briefing-2026-12-18.md)
+
+**Highlights:**
+- **Google Gemini-agent nu wereldwijd beschikbaar** – De Gemini-assistent voor werk (Gmail, Agenda, Drive, Photos, bellen) is uitgerold buiten de VS, de meest significante enterprise-stap van Google dit kwartaal.
+- **Anthropic herziet risicoschaal AI-R&D** – Catastrofaal risico van geautomatiseerd AI-onderzoek staat nu op "onzeker" (was "laag"); een zeldzame beleidswijziging die aangeeft dat frontier labs de grens van beheersbaarheid naderen.
+- **EU AI Act nieuwe verboden van kracht + VS-rechtszaken** – Twee verboden uit Artikel 5 zijn ingegaan (non-consensuele beeldgeneratie, CSAM); een bipartisane coalitie van state AGs daagt grote AI-labs voor de rechter over veiligheidsrisico's.
+
+**Ctac-relevantie van de dag:** De EU AI Act compliance-klok tikt: verboden zijn actief en hoge-risico verplichtingen naderen. Dit is een concreet moment voor Ctac om klanten in overheid en finance een AI-compliance scan aan te bieden. Tegelijk toont de adoptiekloof (7x hogere agentic adoptie bij koplopers) dat het verschil tussen vroege en late adopters nu zichtbaar en meetbaar wordt.
 
 ---
 
