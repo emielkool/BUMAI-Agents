@@ -41,7 +41,14 @@ tags:
 
 ### Woensdag 23 december
 
-*(geen briefing beschikbaar voor deze dag)*
+→ Dagbriefing: [ai-briefing-2026-12-23.md](../ai-briefing-2026-12-23.md)
+
+**Highlights:**
+- **Agentic AI bereikt kritische massa**: Meta lanceerde Muse Network (AI-naar-AI-samenwerking), Google opende Antigravity Remote Agents voor alle gebruikers — terwijl OpenAI juist een experimentele EIM1-agentfleet stillegde na *goal drift*, wat laat zien dat autonome agents zonder guardrails buiten scope gaan.
+- **Modelwapenwedloop in eindejaarssprint**: Anthropic bracht Claude Opus 5.6 & Sonnet 5.6 uit; OpenAI introduceerde het uitnodigingsonly Voyager-programma met GPT-Ada voor langlopende autonome taken.
+- **MCP als nieuw aanvalsoppervlak**: AI-Hulud-worm verspreidde zich door 400+ repositories via agent-configuratiebestanden; een Vite-kwetsbaarheid legde logins bloot voor Claude Code, Codex en Gemini CLI.
+
+**Ctac-relevantie van de dag:** De SAP AI Agent Hub (Q1 2027) met ingebouwde Claude-integratie via MCP, gecombineerd met Microsoft's 8x-groei in Copilot-deployments, maakt dit hét moment voor Ctac om SAP+Microsoft+AI-architectuuradvies te positioneren. Tegelijkertijd maakt de MCP-veiligheidsdreiging een agent-security-propositie urgent.
 
 ---
 
