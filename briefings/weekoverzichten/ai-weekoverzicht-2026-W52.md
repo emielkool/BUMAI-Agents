@@ -69,7 +69,14 @@ tags:
 
 ### Vrijdag 25 december
 
-*(geen briefing beschikbaar voor deze dag)*
+→ Dagbriefing: [ai-briefing-2026-12-25.md](../ai-briefing-2026-12-25.md)
+
+**Highlights:**
+- **Anthropic Claude Opus 5.6 & Sonnet 5.6** (21 dec) met bijgewerkte multi-agent Constitution; Opus 5.6 bij gelijkblijvende API-prijs en nieuw *3D Builds* voor exporteerbare 3D-modellen uit beschrijvingen.
+- **ServiceNow AI Platform zero-day CVE-2026-138442** (CVSS 9.3) staat op CISA KEV met deadline vandaag (25 december); unauthenticated code execution is bewezen geëxploiteerd — directe actie vereist.
+- **EU AI Act verbod nudification-apps** van kracht per 2 december; Article 50(2) labeling synthetische content is ook een gepasseerde deadline — handhaving is live.
+
+**Ctac-relevantie van de dag:** Patchurgentie voor ServiceNow (CISA-deadline vandaag) en een concrete EU AI Act compliance-propositie zijn de twee directe actiepunten. SAP's overname van Pigment en Microsoft's $2,5 mrd Frontier Company-investering bevestigen de enterprise AI-versnelling richting 2027.
 
 ---
 
