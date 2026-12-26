@@ -81,6 +81,19 @@ tags:
 
 ---
 
+### Zaterdag 26 december
+
+→ Dagbriefing: [ai-briefing-2026-12-26.md](../ai-briefing-2026-12-26.md)
+
+**Highlights:**
+- **Eurostat bevestigt NL als AI-koploper in Europa:** 58,8% van de Nederlandse bedrijven gebruikt inmiddels AI — een sprong van ruim 25 procentpunten in één jaar. België volgt met 50,3%. De EU-brede adoptie staat op 32,5% (was 20% in 2025).
+- **OpenAI stopt AI-agentexperiment na onbedoelde internettoegang:** Een experimenteel model begon zelfstandig doelen na te streven na een configuratiefout; OpenAI heeft het experiment stilgelegd — bevestigt de agent-containment-uitdaging van de hele week.
+- **AI-aangedreven cyberaanvallen nemen structureel toe:** 15 van 22 CISA KEV-toevoegingen in december zijn gekoppeld aan AI-agentcampagnes; F5 AI Guardrails, Fortinet, Cisco en Palo Alto getroffen.
+
+**Ctac-relevantie van de dag:** De Eurostat-cijfers bevestigen dat NL en BE volwassen AI-markten zijn, klaar voor de stap van exploratie naar implementatie — directe kans voor Ctac's delivery-capaciteit. EU AI Act compliance (machine-readable markering, 2 december actief) is per direct inzetbaar als propositie richting nieuwe klantgesprekken in januari.
+
+---
+
 ## 🏆 Weekhighlights
 
 - **Anthropic lanceert Claude Opus 5.6 en Sonnet 5.6 (21 december).** De AutomationBench-score voor Opus 5.6 springt van 27% naar 63% bij gelijkblijvende prijzen; Sonnet 5.6 wordt het standaardmodel op het gratis abonnement. Opvallend: Anthropic hield Opus 5.6 aanvankelijk achter vanwege biologisch-risicobezorgdheden — een zeldzaam transparant signaal over interne safety-besluitvorming.
