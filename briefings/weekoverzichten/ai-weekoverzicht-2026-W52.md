@@ -94,6 +94,19 @@ tags:
 
 ---
 
+### Zondag 27 december
+
+→ Dagbriefing: [ai-briefing-2026-12-27.md](../ai-briefing-2026-12-27.md)
+
+**Highlights:**
+- **Eindejaarssprint frontier-modellen:** OpenAI (GPT-6.3 Astra, GPT-6.2 Cyber), Anthropic (Opus 5.6, Sonnet 5.6) en Reflection AI (Beam 2.0 Base, 839B MoE) brachten dit december allen significante nieuwe modellen uit. Claude is inmiddels het primaire enterprise AI-platform bij 40% van de ondervraagde bedrijven.
+- **PaperCut zero-days via AI-gegenereerde aanvallen uitgebuit:** Meerdere zero-days in PaperCut NG/MF-printservers worden actief misbruikt via AI-gegenereerde meerstapige exploits. Patches verwacht op 28 december; directe actie vereist.
+- **Nederland: AI-veiligheidsinstituut en digitale autonomie:** Pleidooi voor NL-Aisi (15–40M euro/jaar), Koning pleit voor menselijke controle over AI in kersttoespraak, Dutch AI Regulatory Sandbox open voor aanmeldingen t/m 31 januari 2027.
+
+**Ctac-relevantie van de dag:** De Dutch AI Regulatory Sandbox biedt Ctac een concrete ingang voor compliance-begeleiding richting klanten in finance, overheid en zorg. PaperCut-patchurgentie voor klanten met printinfrastructuur. Enterprise AI-deployment blijft het kernprobleem voor 2027: Claude'''s 40% enterprise-share bevestigt de juiste modelkeuze voor interne tooling.
+
+---
+
 ## 🏆 Weekhighlights
 
 - **Anthropic lanceert Claude Opus 5.6 en Sonnet 5.6 (21 december).** De AutomationBench-score voor Opus 5.6 springt van 27% naar 63% bij gelijkblijvende prijzen; Sonnet 5.6 wordt het standaardmodel op het gratis abonnement. Opvallend: Anthropic hield Opus 5.6 aanvankelijk achter vanwege biologisch-risicobezorgdheden — een zeldzaam transparant signaal over interne safety-besluitvorming.
