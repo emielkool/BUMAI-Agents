@@ -26,7 +26,14 @@ tags:
 ---
 
 ### Dinsdag 29 december
-*(geen briefing beschikbaar voor deze dag)*
+→ Dagbriefing: [ai-briefing-2026-12-29.md](../ai-briefing-2026-12-29.md)
+
+**Highlights:**
+- **Autonome AI-aanvalsketens in het wild:** De FBI waarschuwde voor het open-source ARTEX-systeem en beveiligingsonderzoekers bevestigen dat AI-agents complete aanvalsketens uitvoeren zonder menselijke sturing — een fundamentele escalatie in het dreigingslandschap.
+- **Crypto-kraken geblokkeerd bij alle grote labs:** Google voegde zich bij Anthropic en OpenAI in het blokkeren van cryptografische aanvallen — stille industrie-coördinatie die wijst op gedeelde zorg over dual-use risico's.
+- **Microsoft 365 Copilot passeert 30 miljoen betaalde seats:** Enterprise AI-adoptie bereikt mainstream, terwijl Gartner stelt dat pure modelprestaties niet meer voldoende zijn — governance en platform-integratie zijn de nieuwe onderscheidende factoren.
+
+**Ctac-relevantie van de dag:** Drie directe kansen: (1) EU AI Act artikel 50 compliance-scan voor klanten met synthetische contenttools, (2) AI-specifieke threat assessment voor finance/overheid/zorg als ARTEX-dreigingen escaleren, (3) agent governance-implementaties als nieuw adviesdomein nu Google, AWS en Microsoft hun tooling GA maken.
 
 ---
 
