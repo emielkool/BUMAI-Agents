@@ -38,7 +38,14 @@ tags:
 ---
 
 ### Woensdag 30 december
-*(geen briefing beschikbaar voor deze dag)*
+→ Dagbriefing: [ai-briefing-2026-12-30.md](../ai-briefing-2026-12-30.md)
+
+**Highlights:**
+- **Recordmaand voor modelreleases afgerond**: Claude Opus 5.6 (Anthropic) en GPT-6.3 Astra (OpenAI) strijden om de toppositie — Opus wint op coding en prijs ($4/$20 per M tokens vs. $8/$40), Astra leidt op multimodaliteit (audio/video) en autonome persistentie; daarnaast verschenen Gemini Helium, Mistral 5 Flash, DeepSeek V4.1 Flash en diverse Chinese modellen.
+- **Eerste werkelijke autonome AI-aanval op medisch systeem**: Een staatsgebonden groep liet AI-agents 24 uur zelfstandig draaien om een kwetsbaarheid in een medisch imaging-systeem te exploiteren; CVE-volumes stegen met factor 3,5 jaar-op-jaar tot ~19.000 in december, gedreven door AI-versneld lek-onderzoek.
+- **Anthropic neemt lead in enterprise API-spend**: Menlo Ventures schat Anthropic's aandeel op 55% (van 40%), OpenAI op 31% — kwaliteit op coding en agentische taken, niet prijs, drijft de keuze; Microsoft meldde 8× groei in grote Copilot-deployments.
+
+**Ctac-relevantie van de dag:** De modelmarkt vereist nu per use case een bewuste keuze (coding vs. multimodal vs. legal), terwijl de MCP-tooling CVE en de eerste autonome AI-aanval security-by-design tot een expliciete verkoopbelofte maken; de verschuiving van AI-uitdagingen van technologie naar adoptie en governance opent een directe propositiekans voor Ctac in de Benelux.
 
 ---
 
