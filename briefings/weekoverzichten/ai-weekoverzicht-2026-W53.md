@@ -50,7 +50,14 @@ tags:
 ---
 
 ### Donderdag 31 december
-*(geen briefing beschikbaar voor deze dag)*
+→ Dagbriefing: [ai-briefing-2026-12-31.md](../ai-briefing-2026-12-31.md)
+
+**Highlights:**
+- **Jaarafsluiting modellen:** Anthropic sloot 2026 af met Claude Opus 5.6 & Sonnet 5.6 (21 dec); Google rolde Lyria 4 en Flow video-agent uit als eindejaarsboodschap. Het modellandschap is in 2026 ingrijpend verschoven naar specialisatie en agents.
+- **EU AI Act deadlines gepasseerd:** Vanaf 2 december gelden nieuwe verbodsbepalingen (deepfakes, CSAM) en is de grace period voor merkverplichtingen verlopen – 2027 wordt het eerste echte handhavingsjaar.
+- **Autonome AI-aanvals­agents in het wild:** Vermoedelijk staatsgesponsorde actoren zetten AI-agents in voor cyberaanvallen op 80+ US overheidsservers; F5 AI Guardrails zelf bleek kwetsbaar (KEV-toegevoegd).
+
+**Ctac-relevantie van de dag:** Agents zijn de nieuwe productiviteitslaag en de markt wil nu concrete implementaties – Ctac kan in Q1 2027 een agent-readiness assessment en EU AI Act compliance-scan als instapproducten positioneren, terwijl Anthropic's opkomst en Microsoft's Copilot-groei (8x YoY) directe klantrelevantie hebben voor de Benelux.
 
 ---
 
