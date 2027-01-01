@@ -62,7 +62,14 @@ tags:
 ---
 
 ### Vrijdag 1 januari
-*(geen briefing beschikbaar voor deze dag)*
+→ Dagbriefing: [ai-briefing-2027-01-01.md](../ai-briefing-2027-01-01.md)
+
+**Highlights:**
+- **OpenAI GPT-6.2 Astra & Sol:** OpenAI sloot het jaar af met twee nieuwe modellen; Astra als frontier-model en Sol voor dagelijks gebruik (20% goedkoper). Google Gemini 3.7 Flash heeft per vandaag nieuwe prijzen ($1,50/$7,50 per 1M tokens). Open-source modellen (Qwen3.8-27B, DeepSeek-V4.1-Flash) blijven de kloof met proprietary modellen dichten.
+- **"Instruction rotsquatting" – nieuwe agentic aanvalsvector:** Aanvallers registreren namen die door verouderde AI-instructiebestanden (AGENTS.md, CLAUDE.md) worden gerefereerd; bij elke agentic run kan kwaadaardige code worden geladen. Tevens: CISA dringt op patch HaloPSA (CVSS 9.3) vóór 3 januari; Cisco CVSS 10.0 VPN-lek actief uitgebuit.
+- **Anthropic verslaat OpenAI in enterprise-adoptie** voor het eerst; Microsoft boekt 19% Q1 2027-omzetgroei via Azure AI; IDC-onderzoek: 65% van enterprises verwacht volledige agentic implementatie in 2027.
+
+**Ctac-relevantie van de dag:** De EU AI Act-deadline van 2 augustus 2027 voor bestaande GPAI-modellen maakt compliance-readiness-assessments tot een directe Q1-kans voor Ctac. Combineer dit met de opkomst van agentic security-risico's (instruction rotsquatting, autonome aanvalsagents) voor een geïntegreerde propositie richting klanten in overheid, finance en zorg.
 
 ---
 
